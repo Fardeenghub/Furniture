@@ -15,6 +15,8 @@ The design is clean, user-friendly, and optimized for both desktop and mobile sc
 
 Features
 Home, About, Services, and Contact pages
+
 Responsive layout for all devices
+
 Smooth scrolling and transitions
 Basic animations/interactivity using JavaScript
